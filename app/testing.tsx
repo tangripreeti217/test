@@ -1,6 +1,7 @@
 interface User{
     id: number, user: string, isLoggedIn : boolean
 }
+
 function userData({id, user, isLoggedIn}: User){
     return(
         <>
