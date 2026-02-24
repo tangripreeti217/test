@@ -10,3 +10,4 @@ function userData({id, user, isLoggedIn}: User){
         </>
     )
 }
+
